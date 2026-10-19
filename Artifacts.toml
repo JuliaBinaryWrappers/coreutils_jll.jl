@@ -1,128 +1,128 @@
 [[coreutils]]
 arch = "aarch64"
-git-tree-sha1 = "b0c1b3ce14f91b9690bc14faaf28f63f2d294bce"
+git-tree-sha1 = "5dacf821facb00909c098e0a53302900e240f5ad"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "c774d816b7260fa7ad4021321e52c0b40dbb0eacb16bb0226227591b83b9efd4"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "bb07f03df837249523f6d1b53b9c82b25aefef384266ace9b6f9eb9abd3b556e"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.aarch64-linux-gnu.tar.gz"
 [[coreutils]]
 arch = "aarch64"
-git-tree-sha1 = "37d87b77420ef1ab4b4d9181e2599328bb5d4eeb"
+git-tree-sha1 = "3ebbb2cb809cdd6f7b41fc7de53da8cba0c837bd"
 libc = "musl"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "b856f1320a8b6c20832937709f7baa80383be6cda575891dca2b5245354df2b1"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.aarch64-linux-musl.tar.gz"
+    sha256 = "d4f016f14e886d3e499e8c0ff61103adb6120d05c7c5c8e032377d3e011a7dc2"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.aarch64-linux-musl.tar.gz"
 [[coreutils]]
 arch = "aarch64"
-git-tree-sha1 = "a58503af18c2dc778ed79becda78a3ff2b44abe5"
+git-tree-sha1 = "4ae454db39230e027d40e7ad3d1c31abb8bf7fdf"
 os = "freebsd"
 
     [[coreutils.download]]
-    sha256 = "2ef60d1a09ea35c1e97599566e9ad0eb3339722f30b4749f2edc19be8cb24a02"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "9a039d52078c0ba43652f3aa5d6634a7095bb0474ff22adac22aa52d65b43c91"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.aarch64-unknown-freebsd.tar.gz"
 [[coreutils]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3eb8eeb39b427a62061fc1902bc07ed2285f3c44"
+git-tree-sha1 = "63b8c89900b7d8fea944c2c093b4139398674779"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "6857507ae300ec667f99981e312e63b3305966874fbe9a821cf94a417638a39a"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "3230231ca2190ae5e945e1c31ff55753a46b772ca297d13ad4a50b9459e23952"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.armv6l-linux-gnueabihf.tar.gz"
 [[coreutils]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "8c9348d1c669a258d346877d51b9975ded5a6185"
+git-tree-sha1 = "84e4ebba524e514390449ab3a32708ea9ec3303a"
 libc = "musl"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "85cab6a4235bbf836424c86795951a75cdd238a501a786507c4a89aed4de1714"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "96b430c3b7cab43674e6a208f0e8eed529976b20a6abc836a4afa885759a9649"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.armv6l-linux-musleabihf.tar.gz"
 [[coreutils]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "59fbb3061dab0af1e1eb1354c3443df71a305aa3"
+git-tree-sha1 = "dac61faec2901d9302414e7635ef3102bbea25fc"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "6c2cb5d647f1b342539734d6f72dc5c79d26861abff46411f9321f1a40d99399"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "9e7b8322e44ce6e5a0a82d8dfc6c571d96bfecec22c188baeefb6398dcb05344"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.armv7l-linux-gnueabihf.tar.gz"
 [[coreutils]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "e376aadc9649c054147220d9f31cc070752d0359"
+git-tree-sha1 = "aba1f222104adf5d14fb75825efccde0d2e23476"
 libc = "musl"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "1e3719a0eddd04014459508f2034026748c8b9745d4054c04259dc15f6545545"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "387a6f8b6166612c6a073d3caec286e21896061ae9546e49c8d498ac8d09a6bd"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.armv7l-linux-musleabihf.tar.gz"
 [[coreutils]]
 arch = "i686"
-git-tree-sha1 = "22fd63e34f450eefca2dc280c1de28aefa35546b"
+git-tree-sha1 = "33728dd2c9608cd02900fb90c78e97528eda2de5"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "282287e044ba8aa85e5c64a942fa85b6ca89524b7c7a67585d11074c3f76f5c9"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.i686-linux-gnu.tar.gz"
+    sha256 = "beacc5c85a9cbf84ebd90c0ef024a529ce813beba16538e77b70d5eb765c53af"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.i686-linux-gnu.tar.gz"
 [[coreutils]]
 arch = "i686"
-git-tree-sha1 = "2208aee99a2673eb83c48a4ecd46e2bd4c2700d3"
+git-tree-sha1 = "7d90bc0bd2519658f41454180e535ea2ca8386a2"
 libc = "musl"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "4772c9b98d48a8f1e725d443d04fb94e428cfa3f4d6828266ee3bba86bf915ad"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.i686-linux-musl.tar.gz"
+    sha256 = "b57da1b9fff8c49ee39f57031cb30871ea8193420e2e84d1e93fe6c3890a2d0e"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.i686-linux-musl.tar.gz"
 [[coreutils]]
 arch = "powerpc64le"
-git-tree-sha1 = "e83ad110efa2310f831fa7e8fbb22decc3d39749"
+git-tree-sha1 = "fce1cf65aedfabb389725cf91303efd4452b7e7b"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "ef4a3b717926b3eb2a4a053199203188b1ea287e16e67e771dd57bb793176646"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "6803399d0f67eb5dccd3fde1e1b46e4cc4523cc0c68c6391d3ebd4476e7584f3"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.powerpc64le-linux-gnu.tar.gz"
 [[coreutils]]
 arch = "riscv64"
-git-tree-sha1 = "710973a1e8fd7b41c1963b25289d465e796ef670"
+git-tree-sha1 = "38c1292f210b87aa82af0eced29c070cbcfd3db8"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "863ecdbd4bf20f84a84a3183621eace7caf156599b7f7ceddec85516b00ef94c"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "0a4c674de3ce8eb4210f0b4608838cd52c0e5826b0042205e50d299dc51a8d19"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.riscv64-linux-gnu.tar.gz"
 [[coreutils]]
 arch = "x86_64"
-git-tree-sha1 = "b4f58f884773ede28f114adcb5d58c29ece1ce46"
+git-tree-sha1 = "dcb215d48e01b7062b473e048187a0df21e8c8ad"
 libc = "glibc"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "665c8c3347ec009c47d7abcc8ad7a344997ceec77d2945b71d8c156b072c2a1a"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "bebde2326a524c839f18b7ef99eeafeb333a3d458f0f9751a9390cece2ba8a57"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.x86_64-linux-gnu.tar.gz"
 [[coreutils]]
 arch = "x86_64"
-git-tree-sha1 = "f818499d121bb6ec3678d747fa169c1deabed9ca"
+git-tree-sha1 = "def015b82970c41dd9df9598264cccdc5cbd07e0"
 libc = "musl"
 os = "linux"
 
     [[coreutils.download]]
-    sha256 = "a4e56074e5257bc7ae3a58c5994f9e48fdb8cfa82e131284453ddd60d3ed4486"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.x86_64-linux-musl.tar.gz"
+    sha256 = "0de9299aa42b0d8eade34ab951f1a86dbb48c6ddbc063a31d30ad08a2538632a"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.x86_64-linux-musl.tar.gz"
 [[coreutils]]
 arch = "x86_64"
-git-tree-sha1 = "f1cac878a1554507f28d338c27775cf1ecc50a67"
+git-tree-sha1 = "8a3e9255be3d50a957cd7a714522ab2790526ec5"
 os = "freebsd"
 
     [[coreutils.download]]
-    sha256 = "168c41092f4fe77319da9a461d18a8a15c604ba26e31e8a363cd4e46003b508d"
-    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.11.0+0/coreutils.v9.11.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "954d17896544bcf824cc66130751c2bbbd2c0f2611e46b690d5c6bd6c71ec2c2"
+    url = "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.12.0+0/coreutils.v9.12.0.x86_64-unknown-freebsd.tar.gz"
